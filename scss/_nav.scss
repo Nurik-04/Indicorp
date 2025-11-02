@@ -1,0 +1,267 @@
+// ----------------------------------------news
+.navi__container{
+    padding-bottom: 98px;
+    height: 1963px;
+}
+.news {
+    width: 1200px;
+    height: 404px;
+    border: 1px solid darkblue;
+}
+
+.news__img__box {
+    width: 1000px;
+    height: 175px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    border: 1px solid darkblue;
+    align-content: center;
+    margin-left: 100px;
+}
+
+.news__img {
+    width: 153px;
+    margin: 0px 30px;
+}
+
+.news__form {
+    width: 1050px;
+    height: 124px;
+    background-color: #16697A;
+    margin-left: 75px;
+    margin-top: 20px;
+    padding: 30px 50px;
+    border-radius: 2px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.form__title {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    width: 258px;
+    height: 64px;
+    color: #FFFFFF;
+}
+
+.email__box {
+    width: 453px;
+    height: 57px;
+    border: 1px solid #E5E5E5;
+    border-radius: 10px;
+}
+
+.form__input {
+    display: inline-block;
+    background: #F9F9F9;
+    width: 330px;
+    height: 57px;
+    border: none;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    padding-left: 20px;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 28px;
+    letter-spacing: 0.2px;
+    color: #737373;
+}
+
+.form__btn {
+    display: inline-block;
+    width: 117px;
+    height: 58px;
+    border-width: 1px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background: #FFA62B;
+    border: 1px solid #E5E5E5;
+    color: #FFFFFF;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 28px;
+    text-align: center;
+}
+
+// -----------------------------------------contact
+.contact {
+    width: 1200px;
+    height: 808px;
+    background-color: #F3F3F3;
+    align-content: center;
+    text-align: center;
+}
+
+.contact__title {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 57px;
+    letter-spacing: 0.2px;
+    color: #252B42;
+}
+
+.contact__text {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    color: #737373;
+    margin-top: 20px;
+    margin-bottom: 90px;
+}
+
+.contact__list {
+    width: 1050px;
+    height: 333px;
+    margin-left: 75px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.contact__item {
+    width: 329px;
+    height: 333px;
+    border: 1px solid #edd8ff;
+    align-content: center;
+}
+
+.contact__item:hover {
+    background-color: #252B42;
+    color: #7c93f0;
+}
+
+.contact__icon {
+    font-size: 72px;
+    margin-bottom: 30px;
+}
+
+.contact__link {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    text-align: center;
+    margin: 10px 0px;
+    color: #7c93f0;
+}
+
+.contact__item__title {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.contact__btn {
+    width: 160;
+    height: 44;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border-width: 1px;
+    border: 1px solid #FFA62B;
+    color: #FFA62B;
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    text-align: center;
+}
+
+.contact__btn:hover {
+    border: 1px dashed #FFFFFF;
+    background-color: #252B42;
+    color: #FFFFFF;
+}
+
+// --------------------------------customer
+.customer {
+    width: 1200px;
+    height: 751px;
+    background-color: #FAFAFA;
+    align-content: center;
+}
+
+.customer__form {
+    width: 1050px;
+    height: 436px;
+    margin-left: 75px;
+    display: flex;
+    flex-direction: column;
+}
+
+.customer__input {
+    width: 1050px;
+    height: 50px;
+    padding: 12px 20px;
+    border: 1px solid #E0E0E0;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 1%;
+    color: #828282;
+    margin-bottom: 20px;
+}
+
+.customer__textar {
+    width: 1050px;
+    height: 156px;
+    padding: 12px 20px;
+    font-size: 15px;
+    letter-spacing: 1%;
+    color: #E0E0E0;
+    margin-bottom: 20px;
+    border: 1px solid #E0E0E0;
+}
+
+.customer__select {
+    width: 1050px;
+    height: 50px;
+    justify-content: space-between;
+    padding: 12px 20px;
+    color: #000000;
+    border: 1px solid #E0E0E0;
+}
+
+.customer__btn {
+    width: 163px;
+    height: 58px;
+    padding: 15px 40px;
+    border-radius: 5px;
+    background: #FFA62B;
+    border: none;
+    color: #FFFFFF;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 28px;
+    text-align: center;
+    margin-left: 520px;
+    margin-top: 20px;
+}
+.customer__btn:active {
+    color: white;
+    box-shadow: 0 0.2rem #dfd9d9;
+    transform: translateY(0.2rem);
+}
+.customer__btn:hover:not(:disabled) {
+    background: lightcoral;
+    color: white;
+    text-shadow: 0 0.1rem #bcb4b4;
+}
+.customer__btn:disabled {
+    cursor: auto;
+    color: grey;
+}
+
+
